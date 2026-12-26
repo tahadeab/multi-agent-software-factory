@@ -1,5 +1,7 @@
 # Forgeflow — Multi-Agent Software Factory
 
+[![CI](https://github.com/tahadeab/multi-agent-software-factory/actions/workflows/ci.yml/badge.svg)](https://github.com/tahadeab/multi-agent-software-factory/actions/workflows/ci.yml)
+
 [![CodeQL](https://github.com/tahadeab/multi-agent-software-factory/actions/workflows/codeql.yml/badge.svg)](https://github.com/tahadeab/multi-agent-software-factory/actions/workflows/codeql.yml)
 
 Forgeflow is an AI-powered engineering control plane that turns a natural-language software requirement into a durable, governed development workflow. It is designed to make agentic work inspectable rather than opaque: each agent run, dependency, event, approval decision, output artifact, and retry is persisted in the project state.
