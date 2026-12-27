@@ -6,6 +6,8 @@
 
 [![CodeQL](https://github.com/tahadeab/multi-agent-software-factory/actions/workflows/codeql.yml/badge.svg)](https://github.com/tahadeab/multi-agent-software-factory/actions/workflows/codeql.yml)
 
+> **In 30 seconds:** an AI engineering control plane that turns a natural-language brief into a governed, durable multi-agent workflow — DAG scheduling, approval gates, retries, artifacts and a live operations dashboard. **Run it:** `cp .env.example .env && docker compose up --build`.
+
 Forgeflow is an AI-powered engineering control plane that turns a natural-language software requirement into a durable, governed development workflow. It is designed to make agentic work inspectable rather than opaque: each agent run, dependency, event, approval decision, output artifact, and retry is persisted in the project state.
 
 ## What the platform does
