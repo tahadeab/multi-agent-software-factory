@@ -105,9 +105,10 @@ The platform requires a MySQL-compatible database for its own operational state.
 
 ## Running with Docker Compose
 
-The local compose topology includes an application container and MySQL-compatible state store. It is for development only; it does not create a production deployment or replace approval gates.
+The local compose topology includes an application container and MySQL-compatible state store. It is for development only; it does not create a production deployment or replace approval gates. Copy `.env.example` to `.env` and replace the development passwords before exposing the database port.
 
 ```bash
+cp .env.example .env
 docker compose up --build
 ```
 
