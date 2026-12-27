@@ -1,5 +1,7 @@
 # Forgeflow — Multi-Agent Software Factory
 
+> 🧭 **Earlier AI project** on my Full-Stack portfolio account — my current AI Engineering work (LLMs, VLMs, on-device AI, agents & MCP) lives at **[github.com/tahadeab-ai](https://github.com/tahadeab-ai)**.
+
 [![CI](https://github.com/tahadeab/multi-agent-software-factory/actions/workflows/ci.yml/badge.svg)](https://github.com/tahadeab/multi-agent-software-factory/actions/workflows/ci.yml)
 
 [![CodeQL](https://github.com/tahadeab/multi-agent-software-factory/actions/workflows/codeql.yml/badge.svg)](https://github.com/tahadeab/multi-agent-software-factory/actions/workflows/codeql.yml)
